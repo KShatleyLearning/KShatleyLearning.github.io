@@ -29,13 +29,23 @@
         theme: {
           extend: {
             colors: {
-              roseMauve: "#C89F9C",
-              roseMauveLight: "#EBD8D5",
-              roseMauveDark: "#A67C79",
+              softBlush: "#F2F2F0",
+              roseMauve: "#77808C",
+              roseMauveLight: "#6FBFB1",
+              roseMauveDark: "#BF6F84",
               warmSand: "#F9F6F0",
-              charcoalText: "#2D3142",
-              mutedTaupe: "#8D807A",
-              softBlush: "#F3E9E7",
+              charcoalText: "#0D0708",
+              mutedTaupe: "#0D0708",
+              banana: "#D9C252",
+
+
+              // roseMauve: "#C89F9C",
+              // roseMauveLight: "#EBD8D5",
+              // roseMauveDark: "#A67C79",
+              // warmSand: "#F9F6F0",
+              // charcoalText: "#2D3142",
+              // mutedTaupe: "#8D807A",
+              // softBlush: "#F3E9E7",
             },
             fontFamily: {
               sans: ["Inter", "sans-serif"],
@@ -93,7 +103,7 @@
           >
           <a
             href="#contact"
-            class="px-5 py-2.5 rounded-full bg-roseMauve text-white hover:bg-roseMauveDark transition-all shadow-sm"
+            class="px-5 py-2.5 rounded-full bg-roseMauveDark text-white hover:bg-roseMauveLight transition-all shadow-sm"
             >Get in Touch</a
           >
         </nav>
@@ -128,7 +138,8 @@
         >
         <a
           href="#contact"
-          class="inline-block px-5 py-2 rounded-full bg-roseMauve text-white text-sm font-medium"
+          class="inline-block px-5 py-2 rounded-full bg-roseMauveDark text-white text-sm font-medium  hover:bg-roseMauveLight transition-all shadow-sm"
+          
           >Get in Touch</a
         >
       </div>
@@ -142,7 +153,7 @@
           <div
             class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-softBlush text-roseMauveDark text-xs font-semibold tracking-wider uppercase"
           >
-            <i class="fa-solid fa-graduation-cap"></i> Learning Designer
+            <!-- <i class="fa-solid fa-graduation-cap"></i> Instructional Designer -->
           </div>
           <h1
             class="text-4xl md:text-6xl font-normal leading-tight text-charcoalText"
@@ -160,13 +171,13 @@
           >
             <a
               href="#portfolio"
-              class="px-8 py-3.5 rounded-full bg-roseMauve text-white font-medium hover:bg-roseMauveDark transition-all shadow-sm flex items-center gap-2"
+              class="px-8 py-3.5 rounded-full bg-roseMauveDark text-white font-medium hover:bg-roseMauveLight transition-all shadow-sm flex items-center gap-2"
             >
               View Portfolio <i class="fa-solid fa-arrow-right text-xs"></i>
             </a>
             <a
               href="#about"
-              class="px-8 py-3.5 rounded-full border border-roseMauveLight text-charcoalText font-medium hover:bg-softBlush transition-all"
+              class="px-8 py-3.5 rounded-full border border-roseMauveLight text-charcoalText font-medium hover:bg-roseMauveLight transition-all"
             >
               Learn More
             </a>
@@ -175,7 +186,7 @@
         <div class="flex-1 w-full max-w-md">
           <div class="relative">
             <div
-              class="absolute -inset-4 bg-roseMauveLight/50 rounded-3xl transform rotate-3 filter blur-sm"
+              class="absolute -inset-4 bg-roseMauveDark/20 rounded-3xl transform rotate-3 filter blur-sm"
             ></div>
             <div
               class="relative bg-white p-4 rounded-2xl shadow-md border border-roseMauveLight/30"
@@ -238,7 +249,7 @@
               <img
                 src="03 images/workingtogether.svg"
                 alt="Diagram of one shape leading to another"
-                class="rounded-xl bg-roseMauveLight/50 w-full h-64 object-cover transform -translate-y-4"
+                class="rounded-xl bg-roseMauveDark/10 w-full h-64 object-cover transform -translate-y-4"
               />
               <img
                 src="03 images/results.svg"
@@ -299,7 +310,7 @@
       <section id="portfolio" class="py-24 px-6 max-w-6xl mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
           <span
-            class="text-xs font-semibold tracking-wider text-roseMauveDark uppercase"
+            class="text-base font-semibold tracking-wider text-roseMauveDark uppercase"
             >Featured Work</span
           >
           <h2 class="text-3xl md:text-4xl font-normal">Portfolio Showcase</h2>
@@ -322,7 +333,7 @@
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span
-                class="absolute bottom-3 right-3 bg-softBlush/90 backdrop-blur-sm text-xs font-medium px-3 py-1 rounded-full text-roseMauveDark"
+               class="absolute bottom-3 right-3 bg-charcoalText/90 backdrop-blur-sm text-xs font-medium px-3 py-1 rounded-full text-banana"
                 >Multi-course Module</span
               >
             </div>
@@ -330,38 +341,38 @@
               <h3 class="font-serif text-xl font-medium text-charcoalText">
                 Introduction to Chinese Business Travel
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed flex-grow">
+              <p class="text-mutedTaupe text-base leading-relaxed flex-grow">
                 An interactive module built in Articulate Storyline designed to
                 prepare business people to travel to China for the first time.
               </p>
 
               <div class="flex flex-wrap gap-2 pt-2">
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Articulate Storyline</span
                 >
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >ADDIE Model</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >UX Writing</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Job Aid</span
                 >
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-                <span class="text-sm text-roseMauveDark font-medium"
+                <span class="text-lg text-roseMauveDark font-medium"
                   >Case Study Available</span
                 >
                 <a
                   href="Piece1.html"
-                  class="w-8 h-8 rounded-full bg-softBlush flex items-center justify-center text-roseMauveDark hover:bg-roseMauve hover:text-white transition-colors"
+                  class="w-8 h-8 rounded-full bg-roseMauveDark flex items-center justify-center text-white hover:bg-roseMauveLight hover:text-white transition-colors"
                 >
                   <i class="fa-solid fa-arrow-right text-lg"></i>
                 </a>
@@ -380,7 +391,7 @@
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span
-                class="absolute bottom-3 right-3 bg-softBlush/90 backdrop-blur-sm text-xs font-medium px-3 py-1 rounded-full text-roseMauveDark"
+                class="absolute bottom-3 right-3 bg-charcoalText/90 backdrop-blur-sm text-sm font-medium px-3 py-1 rounded-full text-banana"
                 >Microlearning</span
               >
             </div>
@@ -388,45 +399,45 @@
               <h3 class="font-serif text-xl font-medium text-charcoalText">
                 5 Steps To Great Customer Calls
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed flex-grow">
+              <p class="text-mutedTaupe text-base leading-relaxed flex-grow">
                 This microlearning was created to assist new student apprentices
                 with proper phone etiquette and message taking. 
               </p>
               <div class="flex flex-wrap gap-2 pt-2">
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Articulate Rise 360</span
                 >
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                 class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Scenario Design</span
                 >
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Simulation</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >ADDIE Model</span
                 >
                <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >UX Writing</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Job Aid</span
                 >
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-                <span class="text-sm text-roseMauveDark font-medium"
+                <span class="text-lg text-roseMauveDark font-medium"
                   >Case Study Available</span
                 >
                 <a
                   href="Piece2.html"
-                  class="w-8 h-8 rounded-full bg-softBlush flex items-center justify-center text-roseMauveDark hover:bg-roseMauve hover:text-white transition-colors"
+                  class="w-8 h-8 rounded-full bg-roseMauveDark flex items-center justify-center text-white hover:bg-roseMauveLight hover:text-white transition-colors"
                 >
                   <i class="fa-solid fa-arrow-right text-lg"></i>
                 </a>
@@ -445,15 +456,15 @@
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span
-                class="absolute bottom-3 right-3 bg-softBlush/90 backdrop-blur-sm text-xs font-medium px-3 py-1 rounded-full text-roseMauveDark"
-                >E-Learning</span
+                class="absolute bottom-3 right-3 bg-charcoalText/90 backdrop-blur-sm text-xs font-medium px-3 py-1 rounded-full text-banana"
+                >eLearning</span
               >
             </div>
             <div class="p-6 flex flex-col flex-grow space-y-4">
               <h3 class="font-serif text-xl font-medium text-charcoalText">
                 Volunteering
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed flex-grow">
+              <p class="text-mutedTaupe text-base leading-relaxed flex-grow">
                 A quick guide to introduce new volunteers to different volunteer
                 positions.
               </p>
@@ -465,27 +476,27 @@
               
               <div class="flex flex-wrap gap-2 pt-2">
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Articulate Storyline</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Bite-sized</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                 class="text-[11px] bg-roseMauveLight px-2.5 py-1 rounded-md text-charcoalText"
                   >Job Aid</span
                 >
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-                <span class="text-sm text-roseMauveDark font-medium"
+                <span class="text-lg text-roseMauveDark font-medium"
                   >Case Study Available</span
                 >
                 <a
                   href="Piece3.html"
-                  class="w-8 h-8 rounded-full bg-softBlush flex items-center justify-center text-roseMauveDark hover:bg-roseMauve hover:text-white transition-colors"
+                  class="w-8 h-8 rounded-full bg-roseMauveDark flex items-center justify-center text-white hover:bg-roseMauveLight hover:text-white transition-colors"
                 >
                   <i class="fa-solid fa-arrow-right text-lg"></i>
                 </a>
@@ -503,7 +514,7 @@
         <div class="max-w-6xl mx-auto">
           <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
             <span
-              class="text-xs font-semibold tracking-wider text-roseMauveDark uppercase"
+              class="text-base font-semibold tracking-wider text-roseMauveDark uppercase"
               >Core Competencies</span
             >
             <h2 class="text-3xl md:text-4xl font-normal">
@@ -519,14 +530,14 @@
               class="p-8 rounded-2xl bg-warmSand border border-roseMauveLight/20 space-y-4"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-softBlush flex items-center justify-center text-roseMauveDark text-xl"
+                class="w-12 h-12 rounded-xl bg-roseMauveDark flex items-center justify-center text-white text-xl"
               >
                 <i class="fa-solid fa-compass-drafting"></i>
               </div>
               <h3 class="font-serif text-xl font-medium">
                 Instructional Design
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed">
+              <p class="text-mutedTaupe text-base leading-relaxed">
                 Expertise in ADDIE, SAM, Backward Design, and Bloom’s Taxonomy
                 to produce structured, goal-oriented learning objectives that
                 meet business needs.
@@ -536,12 +547,12 @@
               class="p-8 rounded-2xl bg-warmSand border border-roseMauveLight/20 space-y-4"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-softBlush flex items-center justify-center text-roseMauveDark text-xl"
+                class="w-12 h-12 rounded-xl bg-roseMauveDark flex items-center justify-center text-white text-xl"
               >
                 <i class="fa-solid fa-laptop-code"></i>
               </div>
               <h3 class="font-serif text-xl font-medium">Authoring Tools</h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed">
+              <p class="text-mutedTaupe text-base leading-relaxed">
                 Proficient in Articulate Storyline, Articulate Rise 360 and Powerpoint. Actively teaching myself HTML and CSS to create this website. Beginning to utilize AI tools.
               </p>
             </div>
@@ -549,12 +560,12 @@
               class="p-8 rounded-2xl bg-warmSand border border-roseMauveLight/20 space-y-4"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-softBlush flex items-center justify-center text-roseMauveDark text-xl"
+                class="w-12 h-12 rounded-xl bg-roseMauveDark flex items-center justify-center text-white text-xl"
               >
                 <i class="fa-solid fa-users-viewfinder"></i>
               </div>
               <h3 class="font-serif text-xl font-medium">Approach & Assessment</h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed">
+              <p class="text-mutedTaupe text-base leading-relaxed">
                 Working with leaders and SMEs to holistically understand needs, assess, and determine the most effective strategy to get results. 
               </p>
             </div>
@@ -568,7 +579,7 @@
       >
         <div class="space-y-4 max-w-xl mx-auto">
           <span
-            class="text-xs font-semibold tracking-wider text-roseMauveDark uppercase"
+            class="text-base font-semibold tracking-wider text-roseMauveDark uppercase"
             >Let's Collaborate</span
           >
           <h2 class="text-3xl md:text-5xl font-normal">
@@ -584,14 +595,14 @@
         >
           <a
             href="mailto:Kristina.Shatley@gmail.com"
-            class="w-full sm:w-auto px-8 py-4 rounded-full bg-roseMauve text-white font-medium hover:bg-roseMauveDark transition-all shadow-sm flex items-center justify-center gap-2"
+            class="w-full sm:w-auto px-8 py-4 rounded-full bg-roseMauveDark text-white font-medium hover:bg-roseMauveLight shadow-sm flex items-center justify-center gap-2"
           >
             <i class="fa-regular fa-envelope"></i>Kristina.Shatley@gmail.com</a
           >
           <a href="https://www.linkedin.com/in/kristina-shatley-msed-958555253"
             target="_blank"
             rel="noopener noreferrer"
-            class="w-full sm:w-auto px-8 py-4 rounded-full border border-roseMauveLight text-charcoalText font-medium hover:bg-softBlush transition-all flex items-center justify-center gap-2"
+            class="w-full sm:w-auto px-8 py-4 rounded-full border border-roseMauveLight text-charcoalText font-medium hover:bg-roseMauveLight transition-all flex items-center justify-center gap-2"
           >
             <i class="fa-brands fa-linkedin-in text-roseMauveDark"></i> Connect
             on LinkedIn</a
@@ -602,7 +613,7 @@
 
     <footer class="bg-white border-t border-roseMauveLight/40 py-12 px-6">
       <div
-        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-mutedTaupe"
+        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-base text-mutedTaupe"
       >
         <p>&copy; 2026 Kristina Shatley. All rights reserved.</p>
         <div class="flex space-x-6">
