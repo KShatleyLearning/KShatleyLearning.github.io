@@ -23,13 +23,14 @@
             theme: {
                 extend: {
                     colors: {
-                        roseMauve: '#C89F9C',
-                        roseMauveLight: '#EBD8D5',
-                        roseMauveDark: '#A67C79',
-                        warmSand: '#F9F6F0',
-                        charcoalText: '#2D3142',
-                        mutedTaupe: '#8D807A',
-                        softBlush: '#F3E9E7'
+                        softBlush: "#F2F2F0",
+              roseMauve: "#77808C",
+              roseMauveLight: "#295B53",
+              roseMauveDark: "#8D3F54",
+              warmSand: "#F9F6F0",
+              charcoalText: "#0D0708",
+              mutedTaupe: "#0D0708",
+              banana: "#87731D",
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -50,21 +51,44 @@
         }
     </style>
 </head>
-<body class="bg-warmSand text-charcoalText antialiased selection:bg-roseMauveLight selection:text-charcoalText">
+<body class="bg-warmSand text-charcoalText antialiased selection:bg-roseMauveLight selection:text-white"
+  >
 
      
 
      <!-- Shared Navigation Menu -->
         <header class="sticky top-0 z-50 bg-warmSand/90 backdrop-blur-md border-b border-roseMauveLight/50">
         <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="index.html#home" class="font-serif text-4xl font-semibold tracking-wide text-charcoalText hover:text-roseMauveDark transition-colors">
+             <a
+          id="home"
+          class="font-serif text-2xl font-semibold tracking-wide text-charcoalText hover:text-roseMauveLight
+          transition-colors"
+        >
                 Kristina Shatley
             </a>
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
-                <a href="index.html#about" class="hover:text-roseMauveDark transition-colors">About Me</a>
-                <a href="#portfolio" class="hover:text-roseMauveDark transition-colors">Portfolio</a>
-                <a href="index.html#expertise" class="hover:text-roseMauveDark transition-colors">Expertise</a>
-                <a href="#contact" class="px-5 py-2.5 rounded-full bg-roseMauve text-white hover:bg-roseMauveDark transition-all shadow-sm">Get in Touch</a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-base font-semibold tracking-wide"
+        >
+              
+                <a href="#about" class="hover:text-roseMauveLight
+           transition-colors"
+            >About Me</a
+          >
+          <a
+            href="#portfolio"
+            class="hover:text-roseMauveLight transition-colors"
+            >Portfolio</a
+          >
+          <a
+            href="#expertise"
+            class="hover:text-roseMauveLight transition-colors"
+            >Expertise</a
+          >
+          <a
+            href="#contact"
+            class="px-5 py-2.5 rounded-full bg-roseMauveDark text-white hover:bg-roseMauveLight transition-all shadow-sm"
+            >Get in Touch</a
+          >
             </nav>
 
             <!-- Mobile Menu Toggle Button -->
@@ -73,11 +97,30 @@
             </button>
         </div>
         <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-warmSand border-b border-roseMauveLight px-6 py-4 space-y-3">
-            <a href="index.html" class="block text-sm font-medium hover:text-roseMauveDark">About Me</a>
-            <a href="#portfolio" class="block text-sm font-medium hover:text-roseMauveDark">Portfolio</a>
-            <a href="index.html#expertise" class="block text-sm font-medium hover:text-roseMauveDark">Expertise</a>
-            <a href="#contact" class="inline-block px-5 py-2 rounded-full bg-roseMauve text-white text-sm font-medium">Get in Touch</a>
+        <div id="mobile-menu"
+        class="hidden md:hidden bg-warmSand border-b border-roseMauveLight px-6 py-4 space-y-3"
+      >
+        <a
+          href="#about"
+          class="block text-base font-medium hover:text-roseMauveLight"
+          >About Me</a
+        >
+        <a
+          href="#portfolio"
+          class="block text-base font-medium hover:text-roseMauveLight"
+          >Portfolio</a
+        >
+        <a
+          href="#expertise"
+          class="block text-base font-medium hover:text-roseMauveLight"
+          >Expertise</a
+        >
+        <a
+          href="#contact"
+          class="inline-block px-5 py-2 rounded-full bg-roseMauveDark text-white text-base font-medium  hover:bg-roseMauveLight transition-all shadow-sm"
+          
+          >Get in Touch</a
+        >
         </div>
     </header>
 
