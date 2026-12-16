@@ -67,6 +67,19 @@
       .font-serif {
         font-family: "Playfair Display", serif;
       }
+       .skip {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip:focus {
+  position: static;
+  width: auto;
+  height: auto;
+}
     </style>
 
   </head>
@@ -76,6 +89,7 @@
     <header
       class="sticky top-0 z-50 bg-warmSand/90 backdrop-blur-md border-b border-roseMauveLight/50"
     >
+    <a href="#main" class="skip">Skip to main content</a>
       <div
         class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between"
       >
