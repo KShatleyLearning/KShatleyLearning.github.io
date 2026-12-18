@@ -23,13 +23,14 @@
             theme: {
                 extend: {
                     colors: {
-                        roseMauve: '#C89F9C',
-                        roseMauveLight: '#EBD8D5',
-                        roseMauveDark: '#A67C79',
-                        warmSand: '#F9F6F0',
-                        charcoalText: '#2D3142',
-                        mutedTaupe: '#8D807A',
-                        softBlush: '#F3E9E7'
+                       softBlush: "#F2F2F0",
+              roseMauve: "#77808C",
+              roseMauveLight: "#295B53",
+              roseMauveDark: "#8D3F54",
+              warmSand: "#F9F6F0",
+              charcoalText: "#0D0708",
+              mutedTaupe: "#0D0708",
+              banana: "#87731D",
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -42,7 +43,7 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            color: #2D3142;
+            color: #0D0708;
             background-color: #F9F6F0;
         }
         h1, h2, h3, .font-serif {
@@ -57,30 +58,70 @@
      <!-- Shared Navigation Menu -->
         <header class="sticky top-0 z-50 bg-warmSand/90 backdrop-blur-md border-b border-roseMauveLight/50">
         <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="index.html#home" class="font-serif text-4xl font-semibold tracking-wide text-charcoalText hover:text-roseMauveDark transition-colors">
+             <a href="https://kshatleylearning.github.io/index.html"
+          id="home"
+          class="font-serif text-2xl font-semibold tracking-wide text-charcoalText hover:text-roseMauveLight
+          transition-colors"
+        >
                 Kristina Shatley
             </a>
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
-                <a href="index.html#about" class="hover:text-roseMauveDark transition-colors">About Me</a>
-                <a href="#portfolio" class="hover:text-roseMauveDark transition-colors">Portfolio</a>
-                <a href="index.html#expertise" class="hover:text-roseMauveDark transition-colors">Expertise</a>
-                <a href="#contact" class="px-5 py-2.5 rounded-full bg-roseMauve text-white hover:bg-roseMauveDark transition-all shadow-sm">Get in Touch</a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-base font-semibold tracking-wide"
+        >
+              
+                <a href="#about" class="hover:text-roseMauveLight
+           transition-colors"
+            >About Me</a
+          >
+          <a
+            href="#portfolio"
+            class="hover:text-roseMauveLight transition-colors"
+            >Portfolio</a
+          >
+          <a
+            href="#expertise"
+            class="hover:text-roseMauveLight transition-colors"
+            >Expertise</a
+          >
+               <a
+            href="#contact"
+            class="px-5 py-2.5 rounded-full bg-roseMauveDark text-white hover:bg-roseMauveLight transition-all shadow-sm"
+            >Get in Touch</a
+          >
             </nav>
 
             <!-- Mobile Menu Toggle Button -->
-            <button id="menu-btn" class="md:hidden text-charcoalText focus:outline-none p-2" aria-label="Toggle Navigation">
+           <button id="menu-btn" class="md:hidden text-charcoalText focus:outline-none p-2" aria-label="Toggle Navigation">
                 <i class="fa-solid fa-bars text-xl"></i>
             </button>
         </div>
         <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-warmSand border-b border-roseMauveLight px-6 py-4 space-y-3">
-            <a href="index.html" class="block text-sm font-medium hover:text-roseMauveDark">About Me</a>
-            <a href="#portfolio" class="block text-sm font-medium hover:text-roseMauveDark">Portfolio</a>
-            <a href="index.html#expertise" class="block text-sm font-medium hover:text-roseMauveDark">Expertise</a>
-            <a href="#contact" class="inline-block px-5 py-2 rounded-full bg-roseMauve text-white text-sm font-medium">Get in Touch</a>
+        <div id="mobile-menu"
+        class="hidden md:hidden bg-warmSand border-b border-roseMauveLight px-6 py-4 space-y-3"
+      >
+        <a
+          href="#about"
+          class="block text-base font-medium hover:text-roseMauveLight"
+          >About Me</a
+        >
+        <a
+          href="#portfolio"
+          class="block text-base font-medium hover:text-roseMauveLight"
+          >Portfolio</a
+        >
+        <a
+          href="#expertise"
+          class="block text-base font-medium hover:text-roseMauveLight"
+          >Expertise</a
+        >
+        <a
+          href="#contact"
+          class="inline-block px-5 py-2 rounded-full bg-roseMauveDark text-white text-base font-medium  hover:bg-roseMauveLight transition-all shadow-sm"
+          
+          >Get in Touch</a
+        >
         </div>
     </header>
-
 
     <main>
       
@@ -89,7 +130,7 @@
 
 <!--testing the top portfolio section-->
  <main>
-        <section class="py-20 md:py-32 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+        <section class="py-20 md:py-32 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-start justify-between gap-12 relative">
             <div class="flex-1 space-y-6 text-center md:text-left">         
                 <h1 class="text-3xl md:text-3xl font-normal text-charcoalText">
                  Customer Calls
@@ -100,21 +141,32 @@
                  </h1>
 
                 <p class="text-mutedTaupe text-lg max-w-xl leading-relaxed">
-                I created this project for an insurance provider. This provider has student workers who are unaccustomed to talking on the phone, which was negatively impacting customer service. Utilizing the clean layouts in Articulate Rise 360, this microlearing was created to teach proper phone etiquette and how to take messages. 
-                <br>
-                <br>
-                This lesson includes interactive elements, a small simulated phone conversation, and a printable job aid.
-                
-                </p>
+                I created this project for an insurance provider. This provider has student workers who are unaccustomed to talking on the phone, which was negatively impacting customer service. This was a clear knowledge and experience gap that could be fixed with training and practice. A quick lesson on why clear communication was important and giving opportunities to practice was the answer. A job aid to reference prior to the call was also provided. <br><br>
+                Utilizing the clean layouts in Articulate Rise 360, this microlearing was created to teach proper phone etiquette and how to take messages.
+This lesson includes interactive elements, a small simulated phone conversation, and a printable job aid.<br><br>
+<strong>My Process:</strong>
+I started with the goal—decrease customer complaints about phone call experiences by 30%. Working backwards from there, I identified what a good phone call entails and what the students were not doing or were doing incorrectly. After deciding on training, I considered the small amount of time students have to work each day and I knew it needed to be a short training. This would allow them to quickly and easily complete the training and start practicing, while being able to refer back to it as needed.<br><br>
+<strong>Evaluation:</strong> Using Kirkpatrick’s 4 levels of evaluation <br><br>
+<strong>Learning:</strong> To assess immediate learning, students needed to pass the lesson questions and were observed making phone calls after training. <br>
+<strong>Behavior:</strong> Messages were taken and the quality of those messages improved. Agents were given the name of the customer, why they needed assistance, and the day/time of the message. <br><br>
+<strong>Results:</strong> Customer complaints were reduced 90%. In order to prevent the complaints in the first place, this will be part of the onboarding process for new hires. The company only hires a new student once a year, so full evaluation will not take place until fall of 2027. At that time, message taking accuracy and customer complaints will be tracked and compared to previous years. Since the agency had not previously recorded those, the best results criteria will be no more than 10% complaints and no more than 10% missed messages in the first month. <br><br>
+<strong>Accessibility: </strong>
+Keyboard navigation worked well, other than having a little trouble with the steps in the process. The matching activity works well with the keyboard, but in editing I will add instructions for keyboard users. <br>
+
+Testing with a screen reader, the focus got lost a few times, reading the correct lines, but the focus highlight was in the wrong place. Further investigation is needed to determine if this was an error in production or a shortcoming of Rise 360. <br><br>
+
+<strong>Reflection:</strong>
+In future revisions, I would like to utilize AI chat technology to better simulate a phone conversation because real conversations do not have replies to choose from. This would offer low stakes practice and learners will get immediate feedback. I will also add keyboard instructions for the interactive elements and work to resolve the focus issues before publishing. 
+
 
 
                 <div class="pt-2 flex flex-wrap gap-4 justify-center md:justify-start">
-                    <a href="https://kshatleylearning.github.io/CustomerCalls" class="px-8 py-3.5 rounded-full bg-roseMauve text-white font-medium hover:bg-roseMauveDark transition-all shadow-sm flex items-center gap-2">
-                        Launch Demo <i class="fa-solid fa-arrow-right text-lg"></i>
+                    <a href="https://kshatleylearning.github.io/CustomerCalls" class="px-8 py-3.5 rounded-full bg-roseMauveDark text-white font-medium hover:bg-roseMauveLight transition-all shadow-sm flex items-center gap-2">
+                         Launch Demo<i class="fa-solid fa-arrow-right text-lg"></i>
                     </a>
                 </div>
             </div>
-            <div class="flex-1 w-full max-w-md">
+            <div class="flex-1 w-full max-w-md sticky top-20">
                 <div class="relative">
                     <div class="absolute -inset-4 bg-roseMauveLight/50 rounded-3xl transform rotate-3 filter blur-sm"></div>
                     <div class="relative bg-white p-4 rounded-2xl shadow-md border border-roseMauveLight/30">
@@ -136,7 +188,8 @@
 <!--Section on portfolio showcase have on each page this first part is just text-->
         <section id="portfolio" class="py-24 px-6 max-w-6xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
-                <span class="text-xs font-semibold tracking-wider text-roseMauveDark uppercase">Featured Work</span>
+                <span
+            class="text-base font-semibold tracking-wider text-roseMauveDark uppercase">Featured Work</span>
                 <h2 class="text-3xl md:text-4xl font-normal">Portfolio Showcase</h2>
                 <p class="text-mutedTaupe">Explore selected learning solutions, interactive modules, and job aids.</p>
             </div>
@@ -154,7 +207,7 @@
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <span
-                class="absolute bottom-3 right-3 bg-softBlush/90 backdrop-blur-sm text-xs font-medium px-3 py-1 rounded-full text-roseMauveDark"
+               class="absolute bottom-3 right-3 bg-banana/100 backdrop-blur-sm text-sm font-medium px-3 py-1 rounded-full text-white"
                 >Multi-course Module</span
               >
             </div>
@@ -162,45 +215,41 @@
               <h3 class="font-serif text-xl font-medium text-charcoalText">
                 Introduction to Chinese Business Travel
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed flex-grow">
+              <p class="text-mutedTaupe text-base leading-relaxed flex-grow">
                 An interactive module built in Articulate Storyline designed to
                 prepare business people to travel to China for the first time.
               </p>
 
-              <div class="flex flex-wrap gap-2 pt-2">
+               <div class="flex flex-wrap gap-2 pt-2">
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >Articulate Storyline</span
                 >
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >ADDIE Model</span
                 >
+               
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
-                  >UX Writing</span
-                >
-                <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >Job Aid</span
                 >
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-                <span class="text-sm text-roseMauveDark font-medium"
+                <span class="text-lg text-roseMauveDark font-semibold"
                   >Case Study Available</span
                 >
                 <a
                   href="Piece1.html"
-                  class="w-8 h-8 rounded-full bg-softBlush flex items-center justify-center text-roseMauveDark hover:bg-roseMauve hover:text-white transition-colors"
+                  class="w-8 h-8 rounded-full bg-roseMauveDark flex items-center justify-center text-white hover:bg-roseMauveLight hover:text-white transition-colors"
                 >
                   <i class="fa-solid fa-arrow-right text-lg"></i>
                 </a>
               </div>
             </div>
           </div>
-
           <!-- Project Card 2 Customer Service-->
           <div
             class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all border border-roseMauveLight/30 flex flex-col group"
@@ -220,51 +269,51 @@
               <h3 class="font-serif text-xl font-medium text-charcoalText">
                 5 Steps To Great Customer Calls
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed flex-grow">
+              <p class="text-mutedTaupe text-base leading-relaxed flex-grow">
                 This microlearning was created to assist new student apprentices
                 with proper phone etiquette and message taking. 
               </p>
-               <div class="flex flex-wrap gap-2 pt-2">
-                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+            <div class="flex flex-wrap gap-2 pt-2">
+                <span
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >Articulate Rise 360</span
                 >
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                 class="text-base bg-banana
+                  px-2.5 py-1 rounded-md text-white"
                   >Scenario Design</span
                 >
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md
+                  text-white"
                   >Simulation</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >ADDIE Model</span
                 >
-               <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
-                  >UX Writing</span
-                >
+              
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >Job Aid</span
                 >
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-                <span class="text-sm text-roseMauveDark font-medium"
+                <span class="text-lg text-roseMauveDark font-semibold"
                   >Case Study Available</span
                 >
                 <a
                   href="Piece2.html"
-                  class="w-8 h-8 rounded-full bg-softBlush flex items-center justify-center text-roseMauveDark hover:bg-roseMauve hover:text-white transition-colors"
+                  class="w-8 h-8 rounded-full bg-roseMauveDark flex items-center justify-center text-white hover:bg-roseMauveLight hover:text-white transition-colors"
                 >
                   <i class="fa-solid fa-arrow-right text-lg"></i>
                 </a>
               </div>
             </div>
           </div>
+
 
           <!-- Project Card 3 Volunteering-->
           <div
@@ -285,42 +334,44 @@
               <h3 class="font-serif text-xl font-medium text-charcoalText">
                 Volunteering
               </h3>
-              <p class="text-mutedTaupe text-sm leading-relaxed flex-grow">
+              <p class="text-mutedTaupe text-base leading-relaxed flex-grow">
                 A quick guide to introduce new volunteers to different volunteer
                 positions.
               </p>
               <p>
                 <a
                   href="https://kshatleylearning.github.io/Volunteering/"
-                  target="blank"></a>
-                
+                  target="blank"></a>   
               </p>
               
-               <div class="flex flex-wrap gap-2 pt-2">
+              <div class="flex flex-wrap gap-2 pt-2">
                  <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >Articulate Storyline</span
                 >
                 <span
-                  class="text-[11px] bg-warmSand px-2.5 py-1 rounded-md text-mutedTaupe"
+                  class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
                   >Bite-sized</span
+                >
+                <span
+                 class="text-base bg-banana px-2.5 py-1 rounded-md text-white"
+                  >Job Aid</span
                 >
               
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-               
               </div>
               <div
                 class="pt-4 border-t border-roseMauveLight/20 flex items-center justify-between"
               >
-                <span class="text-sm text-roseMauveDark font-medium"
+                <span class="text-lg text-roseMauveDark font-semibold"
                   >Case Study Available</span
                 >
                 <a
                   href="Piece3.html"
-                  class="w-8 h-8 rounded-full bg-softBlush flex items-center justify-center text-roseMauveDark hover:bg-roseMauve hover:text-white transition-colors"
+                  class="w-8 h-8 rounded-full bg-roseMauveDark flex items-center justify-center text-white hover:bg-roseMauveLight hover:text-white transition-colors"
                 >
                   <i class="fa-solid fa-arrow-right text-lg"></i>
                 </a>
@@ -336,13 +387,13 @@
       >
         <div class="space-y-4 max-w-xl mx-auto">
           <span
-            class="text-xs font-semibold tracking-wider text-roseMauveDark uppercase"
+            class="text-base font-semibold tracking-wider text-roseMauveDark uppercase"
             >Let's Collaborate</span
           >
           <h2 class="text-3xl md:text-5xl font-normal">
             Ready to elevate your learning experience?
           </h2>
-          <p class="text-mutedTaupe">
+          <p class="text-mutedTaupe text-base">
             Whether you need an entire digital course built from scratch or an
             audit of existing training programs, I'd love to connect.
           </p>
@@ -352,16 +403,23 @@
         >
           <a
             href="mailto:Kristina.Shatley@gmail.com"
-            class="w-full sm:w-auto px-8 py-4 rounded-full bg-roseMauve text-white font-medium hover:bg-roseMauveDark transition-all shadow-sm flex items-center justify-center gap-2"
+            class="w-full sm:w-auto px-8 py-4 rounded-full bg-roseMauveDark text-white font-medium hover:bg-roseMauveLight shadow-sm flex items-center justify-center gap-2"
           >
             <i class="fa-regular fa-envelope"></i>Kristina.Shatley@gmail.com</a
           >
           <a href="https://www.linkedin.com/in/kristina-shatley-msed-958555253"
             target="_blank"
             rel="noopener noreferrer"
-            class="w-full sm:w-auto px-8 py-4 rounded-full border border-roseMauveLight text-charcoalText font-medium hover:bg-softBlush transition-all flex items-center justify-center gap-2"
+            class="w-full sm:w-auto px-8 py-4 rounded-full border 
+            border-4
+            border-roseMauveLight 
+          
+            text-charcoalText font-medium hover:bg-roseMauveLight
+            hover:text-white transition-all flex items-center justify-center gap-2"
           >
-            <i class="fa-brands fa-linkedin-in text-roseMauveDark"></i> Connect
+            <i class="fa-brands fa-linkedin-in
+            
+            "></i> Connect
             on LinkedIn</a
           >
         </div>
@@ -372,11 +430,22 @@
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-mutedTaupe">
             <p>&copy; 2026 Kristina Shatley. All rights reserved.</p>
             <div class="flex space-x-6">
-                <a href="index.html#about" class="hover:text-roseMauveDark transition-colors">About</a>
-                <a href="#portfolio" class="hover:text-roseMauveDark transition-colors">Portfolio</a>
-                <a href="index.html#expertise" class="hover:text-roseMauveDark transition-colors">Expertise</a>
-                <a href="#contact" class="hover:text-roseMauveDark transition-colors">Contact</a>
-                
+                <a href="#about" class="hover:text-roseMauveLight transition-colors"
+            >About</a
+          >
+          <a
+            href="#portfolio"
+            class="hover:text-roseMauveLight transition-colors"
+            >Portfolio</a
+          >
+          <a
+            href="#expertise"
+            class="hover:text-roseMauveLight transition-colors"
+            >Expertise</a
+          >
+          <a href="#contact" class="hover:text-roseMauveLight transition-colors"
+            >Contact</a
+          >
             </div>
         </div>
     </footer>
